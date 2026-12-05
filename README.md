@@ -1,14 +1,14 @@
-# Hi, I'm Shahbaz Fareed (`shahbazfdev`) 👋
+# Hi, I'm Shahbaz Fareed
 
 **Data & AI Engineer in Islamabad, Pakistan**
 
 I build scalable ETL/ELT data lakehouses, production RAG & deep learning systems, and full-stack web applications.
 
-- 🌐 **Portfolio & Blog:** [shahbazfdev.github.io](https://shahbazfdev.github.io/)
-- 📍 **Location:** Islamabad, Pakistan
-- 💼 **LinkedIn:** [linkedin.com/in/shahbazfdev](https://www.linkedin.com/in/shahbazfdev)
-- 🎥 **YouTube:** [youtube.com/@shahbazfdev](https://www.youtube.com/@shahbazfdev)
-- 📧 **Email:** [shahbazfdev@gmail.com](mailto:shahbazfdev@gmail.com)
+- **Portfolio & Blog:** [shahbazfdev.github.io](https://shahbazfdev.github.io/)
+- **Location:** Islamabad, Pakistan
+- **LinkedIn:** [linkedin.com/in/shahbazfdev](https://www.linkedin.com/in/shahbazfdev)
+- **YouTube:** [youtube.com/@shahbazfdev](https://www.youtube.com/@shahbazfdev)
+- **Email:** [shahbazfdev@gmail.com](mailto:shahbazfdev@gmail.com)
 
 ---
 
