@@ -8,6 +8,7 @@ I build scalable ETL/ELT data lakehouses, production RAG & deep learning systems
 - **Location:** Islamabad, Pakistan
 - **LinkedIn:** [linkedin.com/in/shahbazfdev](https://www.linkedin.com/in/shahbazfdev)
 - **YouTube:** [youtube.com/@shahbazfdev](https://www.youtube.com/@shahbazfdev)
+- **Medium:** [https://medium.com/@shahbazfdev](https://medium.com/@shahbazfdev)
 - **Email:** [shahbazfdev@gmail.com](mailto:shahbazfdev@gmail.com)
 
 ---
