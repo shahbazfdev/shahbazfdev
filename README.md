@@ -6,9 +6,11 @@ I build scalable ETL/ELT data lakehouses, production RAG & deep learning systems
 
 - **Portfolio & Blog:** [shahbazfdev.github.io](https://shahbazfdev.github.io/)
 - **Location:** Islamabad, Pakistan
-- **LinkedIn:** [linkedin.com/in/shahbazfdev](https://www.linkedin.com/in/shahbazfdev)
+- **LinkedIn:** [linkedin.com/in/shahbaz-fareed](https://www.linkedin.com/in/shahbaz-fareed/)
 - **YouTube:** [youtube.com/@shahbazfdev](https://www.youtube.com/@shahbazfdev)
-- **Medium:** [https://medium.com/@shahbazfdev](https://medium.com/@shahbazfdev)
+- **Medium:** [medium.com/@shahbazfdev](https://medium.com/@shahbazfdev)
+- **Credly:** [credly.com/users/shahbazfdev](https://www.credly.com/users/shahbazfdev)
+- **Hugging Face:** [huggingface.co/shahbazfdev](https://huggingface.co/shahbazfdev)
 - **Email:** [shahbazfdev@gmail.com](mailto:shahbazfdev@gmail.com)
 
 ---
