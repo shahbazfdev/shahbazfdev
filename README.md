@@ -4,7 +4,7 @@
 
 I build scalable ETL/ELT data lakehouses, production RAG & deep learning systems, and full-stack web applications.
 
-- **Portfolio & Blog:** [shahbazfdev.github.io](https://shahbazfdev.github.io/)
+- **Portfolio & Blog:** [shahbazfareed.com](https://shahbazfareed.com/)
 - **Location:** Islamabad, Pakistan
 - **LinkedIn:** [linkedin.com/in/shahbaz-fareed](https://www.linkedin.com/in/shahbaz-fareed/)
 - **YouTube:** [youtube.com/@shahbazfdev](https://www.youtube.com/@shahbazfdev)
@@ -31,7 +31,7 @@ I build scalable ETL/ELT data lakehouses, production RAG & deep learning systems
 ---
 
 ## Featured Projects
-- **[NetOps Copilot — Enterprise RAG](https://shahbazfdev.github.io/projects/netops-copilot-enterprise-rag/)** — Network operations RAG copilot for BGP & infrastructure troubleshooting
-- **[Retail Data Lakehouse Pipeline](https://shahbazfdev.github.io/projects/retail-data-lakehouse-analytics-pipeline/)** — End-to-end ELT lakehouse with Airflow, dbt, Soda Core & BigQuery
-- **[Reddit Sentiment ELT Pipeline](https://shahbazfdev.github.io/projects/reddit-sentiment-elt-pipeline/)** — Kimball star schema sentiment pipeline with Airflow, PRAW & VADER
-- **[Real-Time Traffic Flow Prediction](https://shahbazfdev.github.io/projects/traffic-flow-prediction/)** — Edge-to-cloud computer vision & time-series forecasting with ESP32-CAM, YOLOv11 & LSTM
+- **[NetOps Copilot — Enterprise RAG](https://shahbazfareed.com/projects/netops-copilot-enterprise-rag/)** — Network operations RAG copilot for BGP & infrastructure troubleshooting
+- **[Retail Data Lakehouse Pipeline](https://shahbazfareed.com/projects/retail-data-lakehouse-analytics-pipeline/)** — End-to-end ELT lakehouse with Airflow, dbt, Soda Core & BigQuery
+- **[Reddit Sentiment ELT Pipeline](https://shahbazfareed.com/projects/reddit-sentiment-elt-pipeline/)** — Kimball star schema sentiment pipeline with Airflow, PRAW & VADER
+- **[Real-Time Traffic Flow Prediction](https://shahbazfareed.com/projects/traffic-flow-prediction/)** — Edge-to-cloud computer vision & time-series forecasting with ESP32-CAM, YOLOv11 & LSTM
